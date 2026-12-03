@@ -1,0 +1,241 @@
+{
+ "id": "w226",
+ "repo": "hyoshijo",
+ "repository": "https://github.com/boku-kai/hyoshijo",
+ "title": "評紙帖",
+ "writer": "米芾",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853158",
+   "title": "米南宮評紙帖",
+   "year": 1912,
+   "source": "https://dl.ndl.go.jp/pid/853158",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853158/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853158/images/001-1.jpg",
+     "thumb": "ndl/853158/thumbs/001-1.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000001",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1811,
+      492,
+      1150,
+      2309
+     ]
+    },
+    {
+     "file": "ndl/853158/images/001-2.jpg",
+     "thumb": "ndl/853158/thumbs/001-2.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000001",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      473,
+      486,
+      1156,
+      2306
+     ]
+    },
+    {
+     "file": "ndl/853158/images/002-1.jpg",
+     "thumb": "ndl/853158/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000002",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1856,
+      466,
+      1095,
+      2322
+     ]
+    },
+    {
+     "file": "ndl/853158/images/002-2.jpg",
+     "thumb": "ndl/853158/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000002",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      564,
+      486,
+      1114,
+      2316
+     ]
+    },
+    {
+     "file": "ndl/853158/images/003-1.jpg",
+     "thumb": "ndl/853158/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000003",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1778,
+      518,
+      1147,
+      2296
+     ]
+    },
+    {
+     "file": "ndl/853158/images/003-2.jpg",
+     "thumb": "ndl/853158/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000003",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      486,
+      528,
+      1111,
+      2287
+     ]
+    },
+    {
+     "file": "ndl/853158/images/004-1.jpg",
+     "thumb": "ndl/853158/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000004",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1817,
+      509,
+      1166,
+      2296
+     ]
+    },
+    {
+     "file": "ndl/853158/images/004-2.jpg",
+     "thumb": "ndl/853158/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000004",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      541,
+      509,
+      1095,
+      2296
+     ]
+    },
+    {
+     "file": "ndl/853158/images/005-1.jpg",
+     "thumb": "ndl/853158/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000005",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1762,
+      518,
+      1040,
+      2306
+     ]
+    },
+    {
+     "file": "ndl/853158/images/005-2.jpg",
+     "thumb": "ndl/853158/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000005",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      502,
+      515,
+      1079,
+      2303
+     ]
+    },
+    {
+     "file": "ndl/853158/images/006-1.jpg",
+     "thumb": "ndl/853158/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000006",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1785,
+      518,
+      1114,
+      2322
+     ]
+    },
+    {
+     "file": "ndl/853158/images/006-2.jpg",
+     "thumb": "ndl/853158/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000006",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      441,
+      518,
+      1160,
+      2322
+     ]
+    },
+    {
+     "file": "ndl/853158/images/007.jpg",
+     "thumb": "ndl/853158/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000007",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1791,
+      499,
+      1134,
+      2306
+     ]
+    },
+    {
+     "file": "ndl/853158/images/008.jpg",
+     "thumb": "ndl/853158/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853158/R0000008",
+     "width": 3239,
+     "height": 3181,
+     "rect": [
+      1707,
+      450,
+      1134,
+      2309
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 219,
+  "books": [
+   {
+    "book": "評紙帖 (1912 年の複製)",
+    "year": "1912",
+    "source": "https://dl.ndl.go.jp/pid/853158",
+    "holder": "国立国会図書館",
+    "count": 219,
+    "scripts": {
+     "行書": 219
+    }
+   }
+  ]
+ }
+}
